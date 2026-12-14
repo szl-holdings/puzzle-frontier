@@ -8,6 +8,10 @@ MiniSat and OR-Tools CP-SAT through the upstream pipeline, is minimal (every clu
 necessary), carries its difficulty ladder level (L1 unit propagation ... L5 search),
 solver metrics, and minimal-unsatisfiable-core explanations per fact.
 
+## Scope and data boundary
+
+The repository provides 436 solver-certified logic puzzles and an evaluation protocol for LLM reasoning. Whether it is non-clinical, whether it accepts patient data or PHI, and whether it is synthetic-only are UNKNOWN; the excerpt states no clinical or data-acceptance policy.
+
 ## Why it matters
 
 - The upstream paper names larger instances as the open axis: minimal puzzles rarely sit
@@ -51,6 +55,13 @@ API with an x402 payment gate.
 ## For investors
 
 See docs/INVESTOR.md (traction receipts) and docs/MONETIZATION.md (revenue model).
+
+## What this is NOT
+
+- The PyPI package was not published as of the 2026-11-19 check; installation is from source until publication.
+- Premium endpoints under `/premium/` are x402-gated, not ungated.
+- The stated bank contains 436 puzzles; coverage beyond the named Zebra, Futoshiki, Sudoku, and Killer Sudoku sizes is UNKNOWN.
+- Clinical suitability and acceptance of patient data or PHI are UNKNOWN, not established by the excerpt.
 
 ## License
 
