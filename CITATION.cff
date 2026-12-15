@@ -1,8 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata in this file."
 title: "puzzle-frontier"
-abstract: "436 solver-certified logic puzzles beyond the published frontier plus a contamination-free LLM evaluation protocol (MiniSat and OR-Tools CP-SAT certified, MIT)."
+abstract: "436 solver-certified logic puzzles beyond the published frontier plus a contamination-free LLM evaluation protocol (MiniSat and OR-Tools CP-SAT certified). Code is Apache-2.0; the certified dataset keeps its own MIT license."
 type: software
 authors:
   - name: "SZL Holdings"
 repository-code: "https://github.com/szl-holdings/puzzle-frontier"
+license: Apache-2.0
