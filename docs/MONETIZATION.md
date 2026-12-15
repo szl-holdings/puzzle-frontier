@@ -2,7 +2,7 @@
 
 | Tier | What | Price |
 |---|---|---|
-| OSS core | Python package, dataset, self-hosted API (MIT) | free, forever |
+| OSS core | Python package and self-hosted API (Apache-2.0); dataset (MIT, its own license) | free, forever |
 | Hosted API | /random, /validate, eval runs at the edge | per-call credits via x402 micropayments |
 | Premium banks | larger sizes, guaranteed-fresh evals for model labs | subscription / per-bank |
 | Enterprise | certified training and eval data at custom sizes, SLA | license |
