@@ -22,7 +22,7 @@ and training LLM reasoning at the hard end.
 
 ## Moat
 
-1. Certification pipeline (pure solver code; MIT upstream plus our new-size extensions).
+1. Certification pipeline (pure solver code; MIT upstream, plus our new-size extensions under Apache-2.0).
 2. Regenerability: seeded, resumable configs - unlimited fresh contamination-free evals.
 3. Estate AI models (SZLHOLDINGS on Hugging Face) already training on this curriculum.
 

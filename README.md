@@ -28,7 +28,7 @@ The repository provides 436 solver-certified logic puzzles and an evaluation pro
 | Certified dataset (Hugging Face, MIT) | https://huggingface.co/datasets/SZLHOLDINGS/certified-puzzles-frontier-bank-v1 |
 | Upstream contribution PR | https://github.com/sarabehnamian/Puzzle-generation-with-guaranteed-uniqueness/pull/8 |
 | Upstream pipeline (MIT, Sara Behnamian) | https://github.com/sarabehnamian/Puzzle-generation-with-guaranteed-uniqueness |
-| PyPI package | **Not yet published** — checked 2026-11-19, the PyPI link returned 404; install from source below until the package lands |
+| PyPI package | puzzle-frontier 0.1.0 is on PyPI as of 2026-12-14: https://pypi.org/project/puzzle-frontier/ (pip install puzzle-frontier) |
 
 ## Quickstart (dev)
 
@@ -58,7 +58,7 @@ See docs/INVESTOR.md (traction receipts) and docs/MONETIZATION.md (revenue model
 
 ## What this is NOT
 
-- The PyPI package was not published as of the 2026-11-19 check; installation is from source until publication.
+- puzzle-frontier 0.1.0 is on PyPI (https://pypi.org/project/puzzle-frontier/) as of 2026-12-14; it was uploaded with an API token, not yet through PyPI Trusted Publishing.
 - Premium endpoints under `/premium/` are x402-gated, not ungated.
 - The stated bank contains 436 puzzles; coverage beyond the named Zebra, Futoshiki, Sudoku, and Killer Sudoku sizes is UNKNOWN.
 - Clinical suitability and acceptance of patient data or PHI are UNKNOWN, not established by the excerpt.
