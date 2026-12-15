@@ -65,5 +65,5 @@ See docs/INVESTOR.md (traction receipts) and docs/MONETIZATION.md (revenue model
 
 ## License
 
-MIT. The certified puzzle pipeline is (c) 2026 Sara Behnamian (MIT); this repository's
-code and data are MIT with attribution. See LICENSE.
+Apache-2.0. The certified puzzle pipeline is (c) 2026 Sara Behnamian (MIT upstream); this repository's
+code is Apache-2.0, with attribution to the upstream MIT-licensed pipeline. The Hugging Face dataset keeps its own license (MIT, as listed above). See LICENSE.
