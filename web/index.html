@@ -59,7 +59,7 @@ footer a { color:var(--dim); }
   Apache-2.0 - product by SZL Holdings; upstream pipeline (c) Sara Behnamian (MIT)
 </footer>
 <script>
-var API = window.PUZZLE_API || "";
+var API = window.PUZZLE_API || "/api";
 var current = null;
 function el(id) { return document.getElementById(id); }
 function get(url) { return fetch(API + url).then(function (r) { return r.json(); }); }
